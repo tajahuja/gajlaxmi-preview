@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Gajlaxmi Jewellers</title>
+<meta name="description" content="Premium jewellery store website demo for Gajlaxmi Jewellers in Pune. Visitors watch jewellery films, scroll a diamond ring into view, open pieces, shortlist them and prepare a showroom visit. Deep burgundy silk, warm ivory and gold, with large serif headings. Landing page, ecommerce homepage, luxury brand site.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="robots" content="noindex">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#pieces">Skip to the jewellery</a>
+<div id="intro" aria-hidden="true"><i class="emblem"></i></div>
+
+<header id="top">
+  <nav aria-label="Main">
+    <a href="#pieces">Jewellery</a><a href="#worlds">Collections</a><a href="#bridal">Bridal</a><a href="#story">Our story</a>
+  </nav>
+  <a class="logo" href="#top" aria-label="Gajlaxmi Jewellers, home"></a>
+  <div class="tools">
+    <a class="wide" href="#savings">Savings plan</a><a class="wide" href="#stores">Stores</a>
+    <button id="openBag" type="button">Shortlist <b id="bagCount">0</b></button>
+    <button id="openMenu" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+<div id="menu" hidden>
+  <a href="#pieces">Jewellery</a><a href="#worlds">Collections</a><a href="#bridal">Bridal</a><a href="#story">Our story</a><a href="#savings">Savings plan</a><a href="#stores">Stores</a>
+</div>
+
+<main>
+<section class="hero">
+  <div class="frame"><video id="heroFilm" muted loop playsinline preload="auto" aria-label="Gold bridal necklace and jhumkas on burgundy silk"></video><canvas id="dust" aria-hidden="true"></canvas></div>
+  <div class="copy">
+    <h1><span class="ln"><span>A legacy,</span></span><span class="ln"><span>worn in gold</span></span></h1>
+    <p>Bridal, festive and everyday jewellery from Pune, made for the mandap and every milestone after it.</p>
+    <div class="row"><a class="btn gold" href="#pieces"><span>Explore the jewellery</span></a><button class="btn ghost" type="button" data-book><span>Book a private visit</span></button></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="ring" aria-label="The solitaire">
+  <div class="pin">
+    <canvas id="ringC" role="img" aria-label="A diamond solitaire ring turning in the light"></canvas>
+    <div class="cap c1"><h2>Look closer.</h2><p>Light enters a diamond, turns inside it, and comes back as fire.</p></div>
+    <div class="cap c2"><h2>Six claws. One stone.</h2><p>Held high, so light can reach it from every side.</p></div>
+    <div class="cap c3"><h2>Then say yes.</h2><p>The Tara solitaire, in yellow gold.</p><button class="btn gold" type="button" data-open="ring"><span>See the ring</span></button></div>
+  </div>
+</section>
+
+<section id="pieces">
+  <div class="head"><h2 class="rise">Pieces to fall for</h2><div class="chips" role="group" aria-label="Filter jewellery" id="chips"></div></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="worlds">
+  <div class="track">
+    <div class="lead"><h2>Four worlds of Gajlaxmi</h2><p>From ceremonial goldwork to the small piece you never take off.</p></div>
+    <button class="world" data-filter="Bridal" type="button"><img src="media/w_gold.webp" alt="Close view of a gold haar with rubies, emeralds and pearls" loading="lazy"><span><b>Heritage gold</b>Haars, kadas and jhumkas for the wedding days</span></button>
+    <button class="world" data-filter="Diamond" type="button"><img src="media/w_diamond.webp" alt="Solitaire ring on dark silk" loading="lazy"><span><b>Diamond</b>Solitaires and stones set to catch every light</span></button>
+    <button class="world" data-filter="Bridal" type="button"><img src="media/w_moti.webp" alt="Pearl nath resting on a woven gold border" loading="lazy"><span><b>Maharashtrian</b>The nath, the vati and everything they stand for</span></button>
+    <button class="world" data-filter="Everyday" type="button"><img src="media/w_every.webp" alt="Lotus pendant on champagne silk" loading="lazy"><span><b>Everyday</b>Light pieces for the days in between</span></button>
+  </div>
+</section>
+
+<section id="bridal">
+  <div class="film"><video data-film="bridal" muted loop playsinline preload="none" poster="media/bridal.webp" aria-label="Bridal necklace, nath and kadas on a woven gold border"></video></div>
+  <div class="over"><h2 class="rise">The Gajlaxmi bride</h2><p>Bring your family and your outfit. We will help you choose, piece by piece.</p></div>
+  <div class="set"><div><h3>Build the bridal set</h3><p>Tap a piece to add it or leave it out.</p></div><div id="setList"></div><button class="btn gold" type="button" id="addSet"><span>Shortlist this set</span></button></div>
+</section>
+
+<section id="story">
+  <div class="film"><video data-film="craft" muted loop playsinline preload="none" poster="media/craft.webp" aria-label="Close view of a gold jhumka with pearls"></video></div>
+  <div class="txt">
+    <h2 class="rise">The goddess in our name</h2>
+    <p class="words">Gajlaxmi is the form of the goddess Laxmi attended by elephants, a symbol of prosperity and good fortune. Look closely at our emblem and you will find both: the lotus above, the elephant below.</p>
+  </div>
+</section>
+
+<section id="promise">
+  <h2 class="rise">The Gajlaxmi promise</h2>
+  <ul id="promises"></ul>
+</section>
+
+<section id="savings">
+  <div class="film"><video data-film="coins" muted loop playsinline preload="none" poster="media/coins.webp" aria-label="Gold coins with the Gajlaxmi emblem"></video></div>
+  <div class="txt">
+    <h2 class="rise">A little gold, every month</h2>
+    <p>Save toward a wedding or a family milestone. Slide to see what you would put aside.</p>
+    <label for="amt">Each month <output id="amtO"></output></label><input id="amt" type="range" min="1000" max="50000" step="1000" value="10000">
+    <label for="mon">For <output id="monO"></output></label><input id="mon" type="range" min="3" max="36" step="1" value="11">
+    <p class="total"><span>You set aside</span><strong id="tot"></strong></p>
+    <button class="btn burg" type="button" data-book="Savings plan"><span>Talk to us about a plan</span></button>
+    <small>This adds up your own savings only. Plan terms are shared in store.</small>
+  </div>
+</section>
+
+<section id="stores">
+  <h2 class="rise">Come and try it on</h2>
+  <div class="two">
+    <article><h3>Chandan Nagar</h3><address>Water Tank, Vedriti Commercial Building, Pune - Nagar Rd, near Chandanagar, Pune, Maharashtra 411014</address><div class="row"><a class="btn line" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Gajlaxmi%20Jewellers%2C%20Vedriti%20Commercial%20Building%2C%20Chandan%20Nagar%2C%20Pune%20411014"><span>Get directions</span></a><button class="btn burg" type="button" data-book data-store="Chandan Nagar"><span>Book a visit</span></button></div></article>
+    <article><h3>Hadapsar</h3><address>Survey No. 151, Prime Capital, Ground Floor, 15/2, Magarpatta Rd, opposite Tata Showroom, Hadapsar, Pune, Maharashtra 411013</address><div class="row"><a class="btn line" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Gajlaxmi%20Jewellers%2C%20Prime%20Capital%2C%20Magarpatta%20Rd%2C%20Hadapsar%2C%20Pune%20411013"><span>Get directions</span></a><button class="btn burg" type="button" data-book data-store="Hadapsar"><span>Book a visit</span></button></div></article>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="cols">
+    <p class="tag">Jewellery for every blessing</p>
+    <nav aria-label="Footer"><a href="#pieces">Jewellery</a><a href="#worlds">Collections</a><a href="#bridal">Bridal</a><a href="#story">Our story</a><a href="#promise">Our promise</a><a href="#savings">Savings plan</a><a href="#stores">Stores</a></nav>
+  </div>
+  <div class="big" role="img" aria-label="Gajlaxmi Jewellers"></div>
+  <p class="fine"><span>© 2026 Gajlaxmi Jewellers, Pune</span><span>Design preview. The pieces shown are sample designs, not stock.</span></p>
+</footer>
+
+<dialog id="piece" aria-labelledby="pName"><button class="x" type="button" data-close aria-label="Close">×</button><div class="media"><video id="pFilm" muted loop playsinline></video></div><div class="info"><h2 id="pName"></h2><p id="pText"></p><dl id="pSpecs"></dl><div id="pSize"></div><p class="price">Price is set by weight and the day's gold rate. We confirm it with you, line by line.</p><div class="row"><button class="btn burg" type="button" id="pAdd"><span></span></button><button class="btn line" type="button" id="pBook"><span>Try it in store</span></button></div></div></dialog>
+
+<dialog id="bag" aria-labelledby="bagT"><button class="x" type="button" data-close aria-label="Close">×</button><h2 id="bagT">Your shortlist</h2><div id="bagList"></div><button class="btn burg" type="button" id="bagBook"><span>Book a visit to try these</span></button></dialog>
+
+<dialog id="visit" aria-labelledby="vT"><button class="x" type="button" data-close aria-label="Close">×</button><h2 id="vT">Book a private visit</h2>
+  <form id="vForm">
+    <label for="vStore">Store</label><select id="vStore"><option>Chandan Nagar</option><option>Hadapsar</option></select>
+    <label for="vFor">Reason for visit</label><select id="vFor"><option>Bridal jewellery</option><option>Everyday and gifting</option><option>Savings plan</option><option>Old gold exchange</option></select>
+    <label for="vDate">Preferred day</label><input id="vDate" type="date" required>
+    <label for="vName">Your name</label><input id="vName" required autocomplete="name">
+    <label for="vPhone">Mobile number</label><input id="vPhone" type="tel" required autocomplete="tel" pattern="[0-9+ ]{10,16}" title="Enter a 10-digit mobile number">
+    <p id="vPieces"></p>
+    <button class="btn burg" type="submit"><span>Request this visit</span></button>
+  </form>
+  <div id="vDone" role="status" hidden></div>
+</dialog>
+<div id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
